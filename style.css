@@ -203,7 +203,7 @@ ol.refs{padding-left:26px;margin:10px 0 18px;font-size:16px;line-height:1.55}ol.
 @media (max-width:760px){.bigfigs,.bigfigs.two,.evid{grid-template-columns:1fr;gap:12px}.bigfigs>div{padding:20px 18px}.bar{grid-template-columns:1fr 84px;gap:6px 10px}.bar .bn{grid-column:1/-1}.bars{padding:18px 16px}.cmp.inv td:nth-child(2),.cmp.rev td{white-space:normal}}
 header nav a,header>.btn{white-space:nowrap}
 #research{border-top:1px solid #d8e5f1}.mtpanel[hidden]{display:none}.mtpanel{padding-top:26px}h3.mh{font-size:clamp(24px,2.4vw,32px);margin:0 0 12px}.fleet{margin-top:56px;padding-top:44px;border-top:1px solid #d8e5f1}
-h3.bt{font-size:20px;color:#0b2341;margin:26px 0 6px}
+h3.bt{font-size:20px;color:#0a72b5;margin:26px 0 6px}
 .hero .note{font-size:14px;margin-top:18px;color:#111a24}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 6px}.duo .stat .val{color:#0a72b5}
 .cmpwrap{overflow-x:auto;margin:8px 0 10px}.cmp{width:100%;border-collapse:collapse;background:#fff;border:1px solid #c2d6e8;font-size:16px;line-height:1.55}
