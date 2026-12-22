@@ -12,9 +12,9 @@ h3{font-size:clamp(20px,1.6vw,24px);line-height:1.35}
 h3.sub{font-size:14.5px;letter-spacing:.12em;text-transform:uppercase;color:#0a72b5;font-weight:700;margin:44px 0 16px}
 p{margin:0 0 1.2em}.lead{font-size:clamp(18px,1.35vw,21px);line-height:1.7;max-width:800px;color:#000}
 .small{font-size:15px;color:#111a24;margin-top:24px;line-height:1.6}
-.founder{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:48px;align-items:center;margin-top:56px}.founder img{width:100%;height:auto;display:block;border-radius:0}.founder h3{font-size:clamp(26px,2.4vw,34px);font-weight:600;margin:6px 0 4px}.founder .role{font-weight:600;color:#0a72b5;margin:0 0 14px}
+.founder{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:48px;align-items:center;margin-top:56px}.founder img{width:100%;height:auto;display:block;border-radius:0}.founder h3{font-size:clamp(26px,2.4vw,34px);font-weight:600;margin:6px 0 4px}.founder .role{font-weight:600;color:#0a72b5;margin:0 0 14px}.founder .fmail{display:inline-block;margin-top:14px;font-size:18px;font-weight:600;color:#0a72b5;overflow-wrap:anywhere}
 .ccard{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:48px;align-items:end;margin-top:64px}.ccard img{width:100%;height:auto;display:block;border-radius:0}.ccard div{display:flex;flex-direction:column;gap:10px;min-width:0;padding-bottom:12px}.ccard h3{font-size:clamp(26px,2.4vw,34px);font-weight:600;margin:0}.ccard a{font-size:18px;font-weight:600;color:#0a72b5;overflow-wrap:anywhere}
-@media (max-width:760px){.founder{grid-template-columns:1fr;gap:24px}.founder img{max-width:420px}.ccard{grid-template-columns:1fr;gap:20px;margin-left:-20px;margin-right:-20px}.ccard div{padding:0 20px}}
+@media (max-width:760px){.founder{grid-template-columns:1fr;gap:24px;margin-left:-20px;margin-right:-20px}.founder>div{padding:0 20px}.ccard{grid-template-columns:1fr;gap:20px;margin-left:-20px;margin-right:-20px}.ccard div{padding:0 20px}}
 .kicker{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#0a72b5}
 .wrap{max-width:1240px;margin:0 auto;padding:0 32px}.narrow{max-width:860px}
 section{padding:112px 0;border-top:1px solid #d8e5f1}.tint{background:#f2f8fd}
